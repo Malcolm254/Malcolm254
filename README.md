@@ -30,7 +30,7 @@ I am a Software Engineering graduate focused on building scalable backend applic
 
 <p align="left">
   <!-- Fixed LeetCode Card (Removed the trailing slash and adjusted the query) -->
-  <img src="https://leetcode-stats-card.vercel.app/?username=Malcolm_Mwawongo&theme=dark" alt="LeetCode Stats" />
+  <img src="https://leetcode-stats-card.vercel.app/?username=Malcolm254&theme=dark" alt="LeetCode Stats" />
 </p>
 ---
 📅 *Profile last structural upgrade: July 2026*
